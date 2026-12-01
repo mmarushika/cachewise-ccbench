@@ -1,0 +1,176 @@
+{
+  "num_test_sessions": 15,
+  "total_test_calls": 935,
+  "valid_test_calls": 935,
+  "missing_duration_test": 0,
+  "test_calls_assigned": 920,
+  "test_calls_unassigned_no_model": 15,
+  "tools_evaluated": {
+    "Bash": {
+      "test_count": 197,
+      "has_fitted_model": true,
+      "assigned_count": 197,
+      "unassigned_count": 0,
+      "assigned_cluster_distribution": {
+        "0": 5,
+        "1": 42,
+        "2": 1,
+        "4": 10,
+        "5": 60,
+        "6": 6,
+        "8": 13,
+        "9": 13,
+        "10": 5,
+        "11": 31,
+        "12": 5,
+        "13": 3,
+        "16": 3
+      },
+      "mean_similarity": 0.4874653562844566,
+      "median_similarity": 0.4554259988504595
+    },
+    "BashOutput": {
+      "test_count": 12,
+      "has_fitted_model": false,
+      "assigned_count": 0,
+      "unassigned_count": 12,
+      "reason": "Tool was not present in training tasks"
+    },
+    "Edit": {
+      "test_count": 223,
+      "has_fitted_model": true,
+      "assigned_count": 223,
+      "unassigned_count": 0,
+      "assigned_cluster_distribution": {
+        "1": 22,
+        "2": 13,
+        "3": 36,
+        "4": 14,
+        "5": 2,
+        "6": 22,
+        "7": 54,
+        "8": 19,
+        "9": 6,
+        "10": 22,
+        "12": 1,
+        "13": 8,
+        "14": 4
+      },
+      "mean_similarity": 0.35011536714062064,
+      "median_similarity": 0.295261868611738
+    },
+    "Glob": {
+      "test_count": 39,
+      "has_fitted_model": true,
+      "assigned_count": 39,
+      "unassigned_count": 0,
+      "assigned_cluster_distribution": {
+        "1": 39
+      },
+      "mean_similarity": 0.5718481962593773,
+      "median_similarity": 0.45382224298192186
+    },
+    "Grep": {
+      "test_count": 41,
+      "has_fitted_model": true,
+      "assigned_count": 41,
+      "unassigned_count": 0,
+      "assigned_cluster_distribution": {
+        "2": 3,
+        "4": 24,
+        "6": 14
+      },
+      "mean_similarity": 0.5164050400727004,
+      "median_similarity": 0.49605445832703116
+    },
+    "KillShell": {
+      "test_count": 3,
+      "has_fitted_model": false,
+      "assigned_count": 0,
+      "unassigned_count": 3,
+      "reason": "Tool was not present in training tasks"
+    },
+    "LS": {
+      "test_count": 7,
+      "has_fitted_model": true,
+      "assigned_count": 7,
+      "unassigned_count": 0,
+      "assigned_cluster_distribution": {
+        "0": 7
+      },
+      "mean_similarity": 1.0,
+      "median_similarity": 1.0
+    },
+    "Read": {
+      "test_count": 197,
+      "has_fitted_model": true,
+      "assigned_count": 197,
+      "unassigned_count": 0,
+      "assigned_cluster_distribution": {
+        "0": 16,
+        "1": 2,
+        "2": 43,
+        "4": 79,
+        "7": 5,
+        "8": 26,
+        "9": 4,
+        "12": 4,
+        "16": 18
+      },
+      "mean_similarity": 0.6331948149854985,
+      "median_similarity": 0.6496731269264062
+    },
+    "Task": {
+      "test_count": 3,
+      "has_fitted_model": true,
+      "assigned_count": 3,
+      "unassigned_count": 0,
+      "assigned_cluster_distribution": {
+        "0": 3
+      },
+      "mean_similarity": 1.0,
+      "median_similarity": 1.0
+    },
+    "TodoWrite": {
+      "test_count": 172,
+      "has_fitted_model": true,
+      "assigned_count": 172,
+      "unassigned_count": 0,
+      "assigned_cluster_distribution": {
+        "0": 2,
+        "2": 12,
+        "3": 55,
+        "4": 26,
+        "5": 59,
+        "8": 18
+      },
+      "mean_similarity": 0.599363794690147,
+      "median_similarity": 0.5928696943400684
+    },
+    "WebSearch": {
+      "test_count": 3,
+      "has_fitted_model": true,
+      "assigned_count": 3,
+      "unassigned_count": 0,
+      "assigned_cluster_distribution": {
+        "0": 3
+      },
+      "mean_similarity": 1.0,
+      "median_similarity": 1.0
+    },
+    "Write": {
+      "test_count": 38,
+      "has_fitted_model": true,
+      "assigned_count": 38,
+      "unassigned_count": 0,
+      "assigned_cluster_distribution": {
+        "0": 9,
+        "1": 7,
+        "2": 6,
+        "3": 16
+      },
+      "mean_similarity": 0.3229182843995538,
+      "median_similarity": 0.2505201940741425
+    }
+  }
+}

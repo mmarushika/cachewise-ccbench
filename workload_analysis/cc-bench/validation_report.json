@@ -1,0 +1,245 @@
+{
+  "status": "PASS",
+  "all_metrics_matched": true,
+  "diagnostics": {
+    "expected": {
+      "dataset_rows": 74,
+      "unique_task_ids": 74,
+      "tool_calls": 3422,
+      "matched_calls_valid_duration": 3421,
+      "unmatched_calls": 1,
+      "duplicate_invocation_ids": 0,
+      "negative_durations": 0,
+      "invalid_timestamps": 0
+    },
+    "actual": {
+      "dataset_rows": 74,
+      "unique_task_ids": 74,
+      "tool_calls": 3422,
+      "matched_calls_valid_duration": 3421,
+      "unmatched_calls": 1,
+      "duplicate_invocation_ids": 0,
+      "negative_durations": 0,
+      "invalid_timestamps": 0
+    },
+    "mismatches": {}
+  },
+  "tool_breakdown": {
+    "total_counts": {
+      "TodoWrite": 583,
+      "Write": 181,
+      "Bash": 753,
+      "LS": 59,
+      "Read": 736,
+      "Edit": 689,
+      "Glob": 102,
+      "Task": 13,
+      "Grep": 283,
+      "BashOutput": 12,
+      "KillShell": 3,
+      "WebSearch": 5,
+      "MultiEdit": 3
+    },
+    "valid_duration_counts": {
+      "TodoWrite": 583,
+      "Write": 181,
+      "Bash": 752,
+      "LS": 59,
+      "Read": 736,
+      "Edit": 689,
+      "Glob": 102,
+      "Task": 13,
+      "Grep": 283,
+      "BashOutput": 12,
+      "KillShell": 3,
+      "WebSearch": 5,
+      "MultiEdit": 3
+    },
+    "train_counts": {
+      "TodoWrite": 411,
+      "Write": 143,
+      "Bash": 556,
+      "LS": 52,
+      "Read": 539,
+      "Edit": 466,
+      "Glob": 63,
+      "Task": 10,
+      "Grep": 242,
+      "WebSearch": 2,
+      "MultiEdit": 3
+    },
+    "test_counts": {
+      "TodoWrite": 172,
+      "Write": 38,
+      "Read": 197,
+      "Edit": 223,
+      "LS": 7,
+      "Grep": 41,
+      "Bash": 197,
+      "BashOutput": 12,
+      "KillShell": 3,
+      "Task": 3,
+      "Glob": 39,
+      "WebSearch": 3
+    },
+    "fitted_clusters_per_tool": {
+      "Bash": 18,
+      "BashOutput": 0,
+      "Edit": 15,
+      "Glob": 2,
+      "Grep": 8,
+      "KillShell": 0,
+      "LS": 1,
+      "MultiEdit": 1,
+      "Read": 17,
+      "Task": 1,
+      "TodoWrite": 13,
+      "WebSearch": 1,
+      "Write": 4
+    },
+    "cluster_size_distribution": {
+      "Bash": [
+        9,
+        68,
+        17,
+        8,
+        20,
+        64,
+        33,
+        12,
+        26,
+        41,
+        26,
+        177,
+        8,
+        27,
+        6,
+        6,
+        2,
+        5
+      ],
+      "BashOutput": [],
+      "Edit": [
+        3,
+        36,
+        18,
+        37,
+        127,
+        5,
+        28,
+        58,
+        30,
+        13,
+        34,
+        13,
+        8,
+        29,
+        21
+      ],
+      "Glob": [
+        1,
+        62
+      ],
+      "Grep": [
+        3,
+        29,
+        24,
+        35,
+        81,
+        6,
+        41,
+        23
+      ],
+      "KillShell": [],
+      "LS": [
+        52
+      ],
+      "MultiEdit": [
+        3
+      ],
+      "Read": [
+        22,
+        67,
+        30,
+        55,
+        151,
+        4,
+        14,
+        11,
+        49,
+        23,
+        1,
+        5,
+        17,
+        15,
+        4,
+        42,
+        29
+      ],
+      "Task": [
+        10
+      ],
+      "TodoWrite": [
+        34,
+        8,
+        25,
+        81,
+        37,
+        113,
+        7,
+        5,
+        37,
+        6,
+        48,
+        4,
+        6
+      ],
+      "WebSearch": [
+        2
+      ],
+      "Write": [
+        69,
+        14,
+        48,
+        12
+      ]
+    },
+    "single_cluster_fallback_tools": [
+      "LS",
+      "MultiEdit",
+      "Task",
+      "WebSearch"
+    ],
+    "insufficient_training_tools": [
+      "BashOutput",
+      "KillShell"
+    ]
+  },
+  "test_assignment": {
+    "total_test_calls": 935,
+    "assigned_calls": 920,
+    "unassigned_calls_no_model": 15,
+    "tools_without_model": [
+      "BashOutput",
+      "KillShell"
+    ]
+  },
+  "exclusions": {
+    "unmatched_calls": [
+      {
+        "session_id": "ccbench_row_255",
+        "task_id": 43,
+        "tool_use_id": "call_zo6si56aerg",
+        "tool_name": "Bash",
+        "tool_input": {
+          "command": "mkdir logs",
+          "description": "Create logs directory"
+        }
+      }
+    ],
+    "edit_outliers_train_gt_60s": 6,
+    "edit_outliers_test_gt_60s": 4,
+    "read_outliers_train_gt_60s": 0,
+    "read_outliers_test_gt_60s": 0
+  }
+}

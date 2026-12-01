@@ -14,7 +14,9 @@ def iter_events_files(events_dir: Path | None = None) -> Iterator[Path]:
     if not base.is_dir():
         raise FileNotFoundError(f"Events directory not found: {base}")
     for path in sorted(base.rglob("events.json")):
-        if path.name == "events.json" and path.parent.name.startswith("session_"):
+        if path.name == "events.json" and (
+            path.parent.name.startswith("session_") or path.parent.name.startswith("ccbench_row_")
+        ):
             yield path
 
 
